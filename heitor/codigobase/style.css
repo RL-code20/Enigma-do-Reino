@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(82, 82, 82);
+
+}
+.Enigma{
+    text-align: center;
+    border: 5px solid black;
+    width: 500px;
+    height: 600px;
+    background-color: rgb(110, 110, 110);
+
+      font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;    
+}
+.submit{
+margin:20px;
+width: 50%;
+
+}
+.senha{
+width:75%;
+
+
+
+
+}

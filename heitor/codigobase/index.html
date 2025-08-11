@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senhas</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+</style>
+</head>
+<body>
+</head>
+<body>
+<div class="Enigma">
+  <h1>Contexto do enigma</h1>
+  <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus d</h2>
+  <h2>dica 2</h2>
+  
+  <form id="formEnigma" action="#" method="post">
+    <input type="password" id="senha" name="senha" class="senha" placeholder="Digite a senha" required />
+    <input type="submit" class="submit" value="Entrar" />
+  </form>
+
+  <div id="mensagem" class="message"></div>
+</div>
+
+<script>
+  const form = document.getElementById('formEnigma');
+  const mensagem = document.getElementById('mensagem');
+
+  // Senha correta do enigma
+  const senhaCorreta = "segredo123";
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // evita envio e recarregamento
+
+    const senhaDigitada = form.senha.value.trim();
+
+    if (senhaDigitada === senhaCorreta) {
+      mensagem.textContent = "Senha correta! Você desbloqueou o próximo enigma.";
+      mensagem.className = "message success";
+        window.location.href = "enigma2.html";
+      // Aqui você pode redirecionar ou mostrar o próximo enigma
+      // Exemplo: window.location.href = "enigma2.html";
+    } else {
+      mensagem.textContent = "Senha incorreta. Tente novamente.";
+      mensagem.className = "message error";
+    }
+  });
+</script>
+
+</body>
+</html>
+</body>
+</html>
